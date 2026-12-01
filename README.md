@@ -6,7 +6,7 @@ Inspired by the python [argparse](https://docs.python.org/3/library/argparse.htm
 A usage example can be seen in main.cpp <br>
 To use: <br>
 ```
-git clone ...
+git clone https://github.com/IrisoNagami/argparser.git
 cd argparser/
 cmake -B build/
 cd build/
